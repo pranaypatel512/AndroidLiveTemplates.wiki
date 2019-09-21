@@ -6,7 +6,7 @@
 
 We have added templates in individual templates group like AndroidManifest, AndroidXmlLayoutTemplates, AndroidGradle, AndroidXmlMenu etc.
 
-**1. AndroidXmlLayoutTemplates**
+### 1. AndroidXmlLayoutTemplates
 
 | Template Name   	| Purpose       	| Properties |
 |-----------------	|---------------	|------------|
@@ -17,7 +17,7 @@ We have added templates in individual templates group like AndroidManifest, Andr
 | center_horizontal_parent  | Set horizontal constraint on view with parent | app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
 
 
-**2. AndroidManifest**
+### 2. AndroidManifest
 
 | Template Name   	| Purpose       	| Properties |
 |-----------------	|---------------	|------------|
