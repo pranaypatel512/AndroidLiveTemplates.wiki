@@ -22,3 +22,4 @@ We have added templates in individual templates group like AndroidManifest, Andr
 | Template Name   	| Purpose       	| Properties |
 |-----------------	|---------------	|------------|
 | permission_storage | Add read/write permissioin for external storage  | < uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>                < uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+| permission_location | Add location permissioins in manifest  | < uses-permissions android:name="android.permission.ACCESS_COARSE_LOCATION"/> < uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
